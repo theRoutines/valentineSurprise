@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap');
+
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-luxury-deep text-white font-inter overflow-x-hidden m-0 p-0;
+  background: linear-gradient(135deg, #2b0a1f 0%, #1a0512 100%);
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+}
+
+.luxury-gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-luxury-rose to-luxury-gold;
+}
+
+.luxury-button {
+  @apply px-8 py-3 rounded-full bg-gradient-to-r from-luxury-rose to-[#e63273] text-white font-semibold transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-luxury-rose/20;
+}
+
+.luxury-button-outline {
+  @apply px-8 py-3 rounded-full border border-luxury-rose/50 text-luxury-rose font-semibold transition-all hover:bg-luxury-rose/10 hover:border-luxury-rose;
+}
+
+/* Custom Cursor or other luxury effects can go here */
+::selection {
+  @apply bg-luxury-rose/30 text-white;
+}
+
+/* Lenis Recommended CSS */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
