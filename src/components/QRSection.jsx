@@ -46,7 +46,7 @@ const QRSection = () => {
               <h2 className="text-4xl md:text-5xl font-playfair font-bold text-white mb-6">A Letter For You</h2>
               <p className="text-white/60 font-inter text-lg leading-relaxed mb-8">
                 Some words are too precious to be out in the open. 
-                Scan this at 9 PM for something special... or use your private key.
+                For something special...use your private key.
               </p>
               
               <button 
