@@ -60,12 +60,6 @@ const QRSection = () => {
             <div className="relative group/qr">
                 <div className="absolute inset-0 bg-luxury-gold/20 blur-2xl rounded-2xl scale-0 group-hover/qr:scale-100 transition-transform duration-700" />
                 <div className="relative p-4 bg-white rounded-2xl shadow-[0_0_50px_rgba(255,215,0,0.2)]">
-                    <QRCode 
-                        value={`${window.location.origin}/forever`}
-                        size={200}
-                        fgColor="#2b0a1f"
-                        level="H"
-                    />
                     <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                         <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
                             <QrCode className="text-luxury-rose" size={24} />
